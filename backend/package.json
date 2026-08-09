@@ -18,6 +18,11 @@
     "express": "^5.2.1",
     "joi": "^18.0.2",
     "jsonwebtoken": "^9.0.3",
-    "mongoose": "^9.4.1"
+    "mongodb": "^7.2.0",
+    "mongoose": "^9.5.0",
+    "online-mark-analysis": "file:../.."
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
   }
 }
